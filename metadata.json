@@ -1,0 +1,6 @@
+{
+  "name": "Finpals",
+  "description": "Aplikasi manajemen keuangan berbasis OCR untuk membaca struk belanja.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": []
+}
